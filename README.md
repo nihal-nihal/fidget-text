@@ -2,9 +2,9 @@
 
 [Try it on your phone](https://nihal-nihal.github.io/fidget-text/)
 
-Move across the word to pluck independent letter springs, or pull one letter up and down.
+Individual letters spring upward and turn gold under a fingertip.
 
-**Gesture** — Run a finger through the letters. Use the circular arrow to reset.
+**Gesture** — Slide a finger along the greeting. Use the circular arrow to reset.
 
 A standalone HTML Canvas study by Nihal Ghotale. Inspired by [Philip Davis’s SwiftUI experiment](https://x.com/philipcdavis/status/1579855556314996736). Independent browser implementation, with no embedded reference footage or third-party runtime.
 
